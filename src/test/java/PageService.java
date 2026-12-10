@@ -49,11 +49,11 @@ public class PageService {
     }
 
     public void setMail(String userName) {
-        elements.getSendKeyElement(txtUserName, userName); //hiroli4856@loopsnow.com
+        elements.getSendKeyElement(txtUserName, userName);
     }
 
     public void setPassword(String password) {
-        elements.getSendKeyElement(txtPassword, password); //HappyTesting123
+        elements.getSendKeyElement(txtPassword, password);
     }
 
     public void accountLogin() {
